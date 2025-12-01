@@ -1,0 +1,56 @@
+{
+  "name": "love-autostart",
+  "displayName": "LOVE Auto Start on Save",
+  "description": "Automatically launches LÖVE when saving your main.lua file.",
+  "version": "2025.11.30",
+  "publisher": "donreagan",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ronnie-Reagan/love-autostart.git"
+  },
+
+  "activationEvents": [
+    "onFileSystem:workspace"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "love.start",
+        "title": "Start LOVE Game"
+      },
+      {
+        "command": "love.toggleAuto",
+        "title": "LOVE: Toggle Auto-Start on Save"
+      },
+      {
+        "command": "love.toggleDebug",
+        "title": "LOVE: Toggle Debug Mode"
+      }
+    ],
+    "configuration": {
+      "type": "object",
+      "title": "LOVE Auto Start",
+      "properties": {
+        "loveAuto.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Start LOVE automatically on file save."
+        },
+        "loveAuto.debug": {
+          "type": "boolean",
+          "default": false,
+          "description": "Run LOVE in debug mode (separate console)."
+        },
+        "loveAuto.lovePath": {
+          "type": "string",
+          "default": "C:\\Program Files\\LOVE\\love.exe",
+          "description": "Path to the LOVE executable."
+        }
+      }
+    }
+  },
+  "main": "extension.js"
+}
