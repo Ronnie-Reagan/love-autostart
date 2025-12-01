@@ -98,4 +98,3 @@ https://github.com/Ronnie-Reagan/love-autostart
 ## License
 
 [Attribution-NoDerivs 3.0 Canada](https://creativecommons.org/licenses/by-nd/3.0/ca/legalcode.en)
-

@@ -2,7 +2,7 @@
   "name": "love-autostart",
   "displayName": "LOVE Auto Start on Save",
   "description": "Automatically launches LÖVE when saving your main.lua file.",
-  "version": "2025.11.30",
+  "version": "2025.11.31",
   "publisher": "donreagan",
   "engines": {
     "vscode": "^1.80.0"
